@@ -2,7 +2,6 @@
 
 This study investigates the socioeconomic and environmental factors influencing Life Expectancy at Birth (LEAB) using cross-sectional data from the World Bank (2022). The research employs multiple linear regression, rigorous outlier treatment, and variable transformations to ensure statistical validity.
 
----
 
 ## Research Objectives
 * Identify key socioeconomic and environmental determinants of life expectancy.
@@ -10,7 +9,6 @@ This study investigates the socioeconomic and environmental factors influencing 
 * Validate the model by testing classical regression assumptions: linearity, normality, homoscedasticity, and autocorrelation.
 * Improve model performance through variable transformations and outlier treatment.
 
----
 
 ## Methodology
 
@@ -32,7 +30,6 @@ This study investigates the socioeconomic and environmental factors influencing 
 2. **Model Diagnostics:** Durbin–Watson test for autocorrelation, P–P plots for normality, and heteroscedasticity analysis.
 3. **Refinement:** Logarithmic and square transformations were applied to address skewness and improve linearity.
 
----
 
 ## Model Estimation and Results
 
@@ -46,7 +43,6 @@ $$SQLEAB = 6144.230 - 1285.730 \cdot logMR + 10.648 \cdot PUSMDW$$
 * **Autocorrelation:** Durbin–Watson $\approx 1.99$, indicating no autocorrelation.
 * **Validity:** The final model satisfies all classical linear regression assumptions regarding normality and homoscedasticity.
 
----
 
 ## Key Findings
 * **Infant Mortality Rate:** Demonstrates a strong and statistically significant negative effect on life expectancy. It explains a larger proportion of variance than other factors.
